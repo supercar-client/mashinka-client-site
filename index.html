@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07152b">
+  <meta name="description" content="Mashinka Client — легітимний Minecraft-клієнт на Fabric із Liquid Glass інтерфейсом.">
+  <title>Mashinka Client — Play better</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar glass">
+    <a class="brand" href="#home" aria-label="Mashinka Client — на головну">
+      <span class="brand-mark">M</span><span>MASHINKA <small>CLIENT</small></span>
+    </a>
+    <nav>
+      <a href="#features">Можливості</a>
+      <a href="#screenshots">Скріншоти</a>
+      <a href="#updates">Оновлення</a>
+    </nav>
+    <a class="nav-download" href="#download">Завантажити <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> FABRIC · MINECRAFT 26.3</div>
+        <div class="hero-logo" aria-hidden="true">
+          <div class="car">⌁</div>
+          <div class="big-m">M</div>
+        </div>
+        <h1>MASHINKA <span>CLIENT</span></h1>
+        <p class="tagline">Твій Minecraft. Твій стиль.</p>
+        <p class="intro">Легітимний клієнт із чистим інтерфейсом, зручними налаштуваннями та увагою до деталей.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#download">Завантаження <span>↓</span></a>
+          <a class="button secondary" href="#screenshots">Переглянути клієнт</a>
+        </div>
+        <div class="hero-note"><span class="tiny-dot"></span> Розробка триває · Перша версія скоро</div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="preview-frame glass">
+          <div class="frame-top"><span></span><span></span><span></span><label>ГОЛОВНЕ МЕНЮ</label></div>
+          <img src="assets/client-preview.png" alt="Концепт головного меню Mashinka Client" onerror="this.style.display='none';this.parentElement.classList.add('no-preview')">
+          <div class="preview-fallback">MASHINKA<br><small>CLIENT PREVIEW</small></div>
+        </div>
+        <div class="float-card glass"><span class="float-icon">✦</span><div><b>Liquid Glass</b><small>Візуальний стиль</small></div></div>
+      </div>
+    </section>
+
+    <section class="stats glass">
+      <div><b>26.3</b><span>Версія Minecraft</span></div>
+      <div><b>Fabric</b><span>Модлоадер</span></div>
+      <div><b>Legit</b><span>Чесний ігровий досвід</span></div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading"><div class="eyebrow">ЩО ВСЕРЕДИНІ</div><h2>Створений із увагою <span>до деталей</span></h2><p>Починаємо з основи та поступово додаємо корисні можливості.</p></div>
+      <div class="feature-grid">
+        <article class="feature glass"><div class="feature-icon">◇</div><h3>Liquid Glass UI</h3><p>Напівпрозорі панелі, м'яке синє підсвічування та плавні анімації.</p></article>
+        <article class="feature glass"><div class="feature-icon">▦</div><h3>Зручний HUD</h3><p>Корисна інформація на екрані з можливістю налаштування.</p></article>
+        <article class="feature glass"><div class="feature-icon">◉</div><h3>Alt Manager</h3><p>Зручне керування профілями та обліковими записами.</p></article>
+        <article class="feature glass"><div class="feature-icon">⚙</div><h3>Налаштування</h3><p>Зрозумілі параметри клієнта в одному місці.</p></article>
+      </div>
+    </section>
+
+    <section class="section screenshot-section" id="screenshots">
+      <div class="section-heading"><div class="eyebrow">ПЕРШИЙ ПОГЛЯД</div><h2>Побач <span>Mashinka</span></h2><p>Концепт головного меню, з якого починається наш дизайн.</p></div>
+      <div class="large-preview glass"><img src="assets/client-preview.png" alt="Концепт головного меню Mashinka Client"></div>
+    </section>
+
+    <section class="download glass" id="download">
+      <div><div class="eyebrow">СКОРО</div><h2>Готовий спробувати?</h2><p>Ми ще створюємо клієнт. Посилання на завантаження з'явиться після першого стабільного релізу.</p></div>
+      <span class="button disabled" aria-disabled="true">Завантаження скоро</span>
+    </section>
+
+    <section class="section updates" id="updates">
+      <div class="section-heading"><div class="eyebrow">РОЗРОБКА</div><h2>Історія <span>оновлень</span></h2></div>
+      <div class="update-row glass"><span class="version">v0.1.0</span><div><b>Початок проєкту</b><p>Створено основу сайту та визначено візуальний напрям Mashinka Client.</p></div><span class="status">IN DEVELOPMENT</span></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">M</span><span>MASHINKA <small>CLIENT</small></span></a><span>Неофіційний незалежний проєкт. Не пов'язаний із Mojang або Microsoft.</span><span>© <span id="year"></span> Mashinka Client</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
